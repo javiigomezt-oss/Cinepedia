@@ -1,0 +1,226 @@
+body {
+    background-color: #1c1b1b;
+    padding-top: 75px;
+
+}
+
+/*Ajustar el main con el nav*/
+.main-content {
+    padding-top: 75px;
+}
+
+
+/* CAROUSEL adjustments */
+.carousel {
+    background-color: #1c1b1b;
+}
+
+.carousel-inner {
+    max-height: 400px;
+    height: 400px;
+    background-color: #1c1b1b;
+    
+}
+
+.carousel-item {
+    height: 400px;
+    background-color: #1c1b1b;
+}
+
+.carousel-item img {
+    height: 450px;
+    width: 400px;
+    object-fit: cover;
+}
+
+.carousel-img {
+    height: 100%;
+    object-fit: cover; /* Recorta la imagen para cubrir el espacio */
+    filter: brightness(0.8); /* Oscurece un poco la imagen para que el texto resalte */
+}
+
+.carousel-caption {
+    /* Clave: Extiende la superposición para cubrir toda la imagen */
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    background-color: rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: left; /* Alineación del texto */
+}
+
+@media (max-width: 768px) {
+    .carousel-inner {
+        height: 250px !important;
+    }
+
+    .carousel-item {
+        height: 250px !important;
+    }
+}
+
+
+/* MODAL oscuro (igual color que el nav) */
+#modalContacto .modal-content {
+    background-color: #1c1b1b;
+    color: #fff;
+    border: none;
+}
+
+/* Separadores y títulos */
+#modalContacto .modal-header,
+#modalContacto .modal-footer {
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Título */
+#modalContacto .modal-title {
+    color: #fff;
+}
+
+/* Formulario: campos transparentes con borde claro */
+#modalContacto .form-control {
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Placeholder más claro */
+#modalContacto .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Input group (iconos) */
+#modalContacto .input-group-text {
+    background: rgba(255, 255, 255, 0.03);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Botones del modal */
+#modalContacto .btn-secondary {
+    background-color: #2a2929;
+    color: #fff;
+    border: none;
+}
+
+#modalContacto .btn-primary {
+    /* ajusta si quieres color distinto; mantengo azul por defecto */
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+/* Asegura contraste del icono cerrar (fallback si no usas btn-close-white) */
+#modalContacto .btn-close {
+    filter: invert(1) brightness(2);
+}
+
+/* TENDENCIAS */
+.tendencia-card, 
+.tendencia-card-large {
+    background-color: #1c1b1b31;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tendencia-card img,
+.tendencia-card-large img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.tendencia-card .card-body,
+.tendencia-card-large .card-body {
+    padding: 15px;
+}
+
+.tendencia-card .card-title {
+    font-size: 1.1rem;
+}
+
+.tendencia-card-large .card-title {
+    font-size: 1.4rem;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
+/* TARJETAS Uniformizar altura de imágenes en tarjetas */
+.card-img-top {
+    height: 280px;
+    object-fit: contain;
+    object-position: center;
+    margin-top: 10px;
+}
+
+/* Asegurar que todas las tarjetas tengan la misma altura */
+.card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-text {
+    flex-grow: 1;
+    text-align: justify;
+}
+
+.card-title {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Efecto hover en tarjetas */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    /* Sube 10px al pasar el mouse */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    /* Añade sombra profunda */
+}
+
+/* FOOTER CSS adicional para interactividad (agrega esto en tu <style>)*/
+footer a:hover {
+    color: #fff !important;
+}
+
+.container h1 {
+    color: #fff;
+    /* Cambia a blanco al pasar el mause por el footer */
+}
+
+
+/* CARRUSEL  para efectos hover en las imágenes del carrusel */
+/* Efecto hover suave*/
+#carouselNetflix img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Se utiliza # por que es un selector unico de ID */
+#carouselNetflix img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* MENU DESPEGABLE Estilos para el menú desplegable */
+.dropdown-menu .dropdown-item {
+    color: #fff;
+}
